@@ -1,0 +1,24 @@
+# Dataset
+data/raw/
+data/raw.jsonl
+data/documents.jsonl
+data/corpus.txt
+*.parquet
+
+# Trained Tokenizer
+tokenizer/tokenizer.json
+
+# Model Weights
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Training Logs
+logs/
+runs/
